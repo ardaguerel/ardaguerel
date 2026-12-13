@@ -1,16 +1,31 @@
-## Hi there 👋
+# Arda Gürel
 
-<!--
-**ardaguerel/ardaguerel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Clinical Research Specialist** at Memorial Health Group, İstanbul.
+I work site-side on industry-sponsored clinical trials: study start-up,
+protocol feasibility, and contract and budget negotiation with sponsors
+and CROs across a five-hospital network.
 
-Here are some ideas to get you started:
+My background is molecular bioengineering (M.Sc., TU Dresden) and business
+(MBA). I use Python and Excel/VBA to automate the repetitive parts of
+trial operations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Focus areas
+- Clinical trial agreements (CTA/CSA, CDA) and site budgets
+- Study start-up, feasibility and procedure extraction for billing
+- ICH-GCP E6(R3), TİTCK and KVKK compliance
+- Process design: SOPs, handbooks and forms
+
+### On this profile
+- [Online CV](https://ardaguerel.github.io/CV/) – bilingual (EN/TR) one-page CV
+- Coming soon: Excel/VBA and Python tools for clinical research operations,
+  built and tested on synthetic data only
+
+### Toolbox
+Python · Excel/VBA · Power BI · Tableau · MATLAB
+
+### Contact
+[LinkedIn](https://www.linkedin.com/in/ardagurel) · [CV](https://ardaguerel.github.io/CV/)
+
+---
+🇹🇷 İstanbul’da endüstri destekli klinik araştırmalarda merkez tarafında
+çalışıyorum: start-up, fizibilite, sözleşme ve bütçe müzakereleri.
