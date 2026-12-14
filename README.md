@@ -17,8 +17,10 @@ trial operations.
 
 ### On this profile
 - [Online CV](https://ardaguerel.github.io/CV/) – bilingual (EN/TR) one-page CV
-- Coming soon: Excel/VBA and Python tools for clinical research operations,
-  built and tested on synthetic data only
+- [CRT Excel Toolkit](https://github.com/ardaguerel/crt-excel-toolkit) – 23 Excel VBA macros
+  for trial sites: data clean-up, contract price checks, KVKK/GDPR-safe PII de-identification
+  and file combining
+- Python tools for trial operations: coming soon
 
 ### Toolbox
 Python · Excel/VBA · Power BI · Tableau · MATLAB
