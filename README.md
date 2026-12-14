@@ -20,6 +20,9 @@ trial operations.
 - [CRT Excel Toolkit](https://github.com/ardaguerel/crt-excel-toolkit) – 23 Excel VBA macros
   for trial sites: data clean-up, contract price checks, KVKK/GDPR-safe PII de-identification
   and file combining
+- [Visit Window Calculator](https://ardaguerel.github.io/visit-window-calculator/) – plans protocol
+  visit windows around weekends, Turkish public holidays and site closures; runs in the browser
+  ([source](https://github.com/ardaguerel/visit-window-calculator))
 - Python tools for trial operations: coming soon
 
 ### Toolbox
