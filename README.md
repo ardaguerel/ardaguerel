@@ -23,7 +23,11 @@ trial operations.
 - [Visit Window Calculator](https://ardaguerel.github.io/visit-window-calculator/) – plans protocol
   visit windows around weekends, Turkish public holidays and site closures; runs in the browser
   ([source](https://github.com/ardaguerel/visit-window-calculator))
-- Python tools for trial operations: coming soon
+- [Türkiye Clinical Trial Landscape](https://ardaguerel.github.io/tr-trial-landscape/) – trials with sites in Türkiye, from ClinicalTrials.gov, refreshed nightly; charts and analysis tool in progress ([source](https://github.com/ardaguerel/tr-trial-landscape))
+- [CRT Word Toolkit](https://github.com/ardaguerel/crt-word-toolkit) – 9 Word VBA macros for trial documents: text clean-up, personal-data redaction, budget tables, tracked-change summaries and Turkish-English contract checks
+- [Outlook Python Tools](https://github.com/ardaguerel/outlook-python-tools) – turns large Outlook archives into searchable plain text, entirely offline
+- [Clinical Research Calendar 2027–2029](https://github.com/ardaguerel/clinical-research-calendar) – print-ready holidays, oncology congresses and budget dates (EN/TR)
+- [Clinical Research Templates](https://github.com/ardaguerel/clinical-research-templates) – printable notes, meeting, to-do and checklist pages (EN/TR)
 
 ### Toolbox
 Python · Excel/VBA · Power BI · Tableau · MATLAB
