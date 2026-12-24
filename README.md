@@ -9,6 +9,14 @@ My background is molecular bioengineering (M.Sc., TU Dresden) and business
 (MBA). I use Python and Excel/VBA to automate the repetitive parts of
 trial operations.
 
+### Selected work
+- 50+ negotiations of budgets, clinical trial agreements and amendments with sponsors and CROs
+- TİTCK approval of a Phase I centre application (2026), from requirements and SOPs to the dossier and post-audit revisions
+- Framework price offers valid for one to two years, so that later agreements close on pre-agreed terms
+- Sponsor and foreign authority audits led in English, with CAPA follow-up
+
+More detail is in my [CV](https://ardaguerel.github.io/CV/). I work in Turkish, English and German.
+
 ### Focus areas
 - Clinical trial agreements (CTA/CSA, CDA) and site budgets
 - Study start-up, feasibility and procedure extraction for billing
@@ -39,13 +47,30 @@ These are personal projects, not products of my employer.
 - [Aquarium Bench](https://ardaguerel.github.io/aquarium-bench/) – build a freshwater or marine tank in the browser and watch its water chemistry ([source](https://github.com/ardaguerel/aquarium-bench))
 
 ### Toolbox
-Python · JavaScript · Excel/VBA · Power BI · Tableau · MATLAB
+Python · JavaScript · Excel/VBA
 
 ### Contact
 [LinkedIn](https://www.linkedin.com/in/ardagurel) · [CV](https://ardaguerel.github.io/CV/)
 
 ---
-🇹🇷 İstanbul’da endüstri destekli klinik araştırmalarda merkez tarafında
-çalışıyorum: start-up, fizibilite, sözleşme ve bütçe müzakereleri.
-Bu profildeki araçlar merkez tarafındaki günlük işler içindir: vizit planlama,
-PDF karartma, toplantı dökümü, sözleşme ve bütçe kontrolü, Türkiye'deki çalışmaların analizi.
+
+### 🇹🇷 Türkçe özet
+Memorial Sağlık Grubu’nda **Klinik Araştırma Uzmanı** olarak, endüstri destekli
+klinik araştırmalarda merkez tarafında çalışıyorum. Beş hastaneli ağda çalışma
+başlangıcını (start-up), protokol fizibilitesini, faturalandırmaya esas prosedür
+çıkarımını ve sponsor ile CRO’larla yürütülen sözleşme ve bütçe müzakerelerini
+üstleniyorum.
+
+Bugüne kadar 50’yi aşkın bütçe, sözleşme ve tadilat müzakeresi yürüttüm;
+2026’da TİTCK Faz I merkez başvurusunun onay sürecini yönettim. Moleküler
+biyomühendislik yüksek lisansım (TU Dresden) ve MBA derecem, protokolün bilimsel
+yönünü mali ve sözleşmesel yönüyle birlikte değerlendirmemi sağlıyor. Türkçe,
+İngilizce ve Almanca çalışıyorum.
+
+Bu profildeki ücretsiz ve açık kaynaklı araçları, merkezlerin günlük işlerini
+kolaylaştırmak için geliştirdim: vizit planlama, PDF’lerde kişisel veri karartma,
+toplantı dökümü, Excel ve Word’de sözleşme ve bütçe kontrolü, Outlook arşivlerinde
+arama ve Türkiye’deki klinik araştırmaların analizi. Araçlar kişisel projelerimdir,
+işverenimin ürünü değildir.
+
+Ayrıntılı özgeçmiş: [CV](https://ardaguerel.github.io/CV/)
