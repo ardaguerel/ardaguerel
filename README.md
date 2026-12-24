@@ -17,6 +17,7 @@ trial operations.
 
 ### Tools
 All free and open source. None of them sends your files or data anywhere.
+These are personal projects, not products of my employer.
 
 **In the browser**
 - [Türkiye Clinical Trial Landscape](https://ardaguerel.github.io/tr-trial-landscape/) – trials with sites in Türkiye, from ClinicalTrials.gov, refreshed nightly: province map, charts, and an analysis page with filters and Excel export ([source](https://github.com/ardaguerel/tr-trial-landscape))
@@ -33,8 +34,12 @@ All free and open source. None of them sends your files or data anywhere.
 - [Clinical Research Calendar 2027–2029](https://github.com/ardaguerel/clinical-research-calendar) – holidays, oncology congresses and budget dates (EN/TR)
 - [Clinical Research Templates](https://github.com/ardaguerel/clinical-research-templates) – notes, meeting, to-do and checklist pages (EN/TR)
 
+**For fun**
+- [Terrarium Bench](https://ardaguerel.github.io/terrarium-bench/) – build a planted terrarium in the browser and watch its climate ([source](https://github.com/ardaguerel/terrarium-bench))
+- [Aquarium Bench](https://ardaguerel.github.io/aquarium-bench/) – build a freshwater or marine tank in the browser and watch its water chemistry ([source](https://github.com/ardaguerel/aquarium-bench))
+
 ### Toolbox
-Python · Excel/VBA · Power BI · Tableau · MATLAB
+Python · JavaScript · Excel/VBA · Power BI · Tableau · MATLAB
 
 ### Contact
 [LinkedIn](https://www.linkedin.com/in/ardagurel) · [CV](https://ardaguerel.github.io/CV/)
