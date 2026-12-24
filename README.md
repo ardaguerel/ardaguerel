@@ -10,8 +10,8 @@ My background is molecular bioengineering (M.Sc., TU Dresden) and business
 trial operations.
 
 ### Selected work
-- 50+ negotiations of budgets, clinical trial agreements and amendments with sponsors and CROs
-- TİTCK approval of a Phase I centre application (2026), from requirements and SOPs to the dossier and post-audit revisions
+- 100+ negotiations of budgets, clinical trial agreements and amendments with sponsors and CROs
+- Contributed to the documentation and application of a Phase I centre, approved by TİTCK in 2026
 - Framework price offers valid for one to two years, so that later agreements close on pre-agreed terms
 - Sponsor and foreign authority audits led in English, with CAPA follow-up
 
@@ -61,8 +61,9 @@ başlangıcını (start-up), protokol fizibilitesini, faturalandırmaya esas pro
 çıkarımını ve sponsor ile CRO’larla yürütülen sözleşme ve bütçe müzakerelerini
 üstleniyorum.
 
-Bugüne kadar 50’yi aşkın bütçe, sözleşme ve tadilat müzakeresi yürüttüm;
-2026’da TİTCK Faz I merkez başvurusunun onay sürecini yönettim. Moleküler
+Bugüne kadar toplam 100’ü aşkın bütçe, sözleşme ve tadilat müzakeresi yürüttüm;
+2026’da TİTCK onayı alan bir Faz I merkezinin dokümantasyon ve başvuru
+çalışmalarına katkı sağladım. Moleküler
 biyomühendislik yüksek lisansım (TU Dresden) ve MBA derecem, protokolün bilimsel
 yönünü mali ve sözleşmesel yönüyle birlikte değerlendirmemi sağlıyor. Türkçe,
 İngilizce ve Almanca çalışıyorum.
